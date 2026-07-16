@@ -1,0 +1,17 @@
+{
+  "id": "skyblock-world-exporter",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "cat.mona.skyblockworldexporter.SkyBlockWorldExporter::init"
+      }
+    ]
+  },
+  "accessWidener": "skyblock-world-exporter.classTweaker",
+  "mixins": [
+    "skyblock-world-exporter.mixins.json"
+  ]
+}
