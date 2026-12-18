@@ -21,12 +21,12 @@ repositories {
 dependencies {
     minecraft("net.mojang:minecraft:26.2")
     implementation("net.fabricmc:fabric-loader:0.19.3")
-    api("tech.thatgravyboat:skyblock-api:4.2.4") {
+    api("tech.thatgravyboat:skyblock-api:4.3.6") {
         capabilities { requireCapability("tech.thatgravyboat:skyblock-api-26.2") }
     }
 
     implementation("net.fabricmc:fabric-language-kotlin:1.13.12+kotlin.2.4.0")
-    implementation("net.fabricmc.fabric-api:fabric-api:0.154.2+26.2")
+    implementation("net.fabricmc.fabric-api:fabric-api:0.161.1+26.2")
 
     runtimeOnly("me.djtheredstoner:DevAuth-fabric:1.2.2")
 

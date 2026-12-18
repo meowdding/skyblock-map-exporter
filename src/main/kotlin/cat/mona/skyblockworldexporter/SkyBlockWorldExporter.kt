@@ -33,7 +33,9 @@ object SkyBlockWorldExporter {
     @Subscription
     @TimePassed("1s")
     context(_: TickEvent)
-    fun tick() { instance?.tick() }
+    fun tick() {
+        instance?.tick()
+    }
 
     var rawIsland: String? = null
 
@@ -60,6 +62,18 @@ object SkyBlockWorldExporter {
                 executes {
                     instance = null
                     !"Stopped save instance!"
+                }
+            }
+            "editor" {
+                executes {
+                    BoundingBoxEditor.toggle()
+                    !"meow"
+                }
+                "next" {
+                    executes {
+                        BoundingBoxEditor.next()
+                        !"Next thingy :3"
+                    }
                 }
             }
         }
