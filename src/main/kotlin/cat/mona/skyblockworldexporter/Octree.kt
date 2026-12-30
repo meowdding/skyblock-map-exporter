@@ -1,8 +1,6 @@
 package cat.mona.skyblockworldexporter
 
 import net.minecraft.core.BlockPos
-import kotlin.collections.filter
-import kotlin.collections.first
 import kotlin.math.max
 
 data class Octree(val boxes: List<BoundingBox>, val minSize: Int) : GizmoEmitter {

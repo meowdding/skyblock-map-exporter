@@ -32,14 +32,13 @@ import java.util.concurrent.CompletableFuture
 import java.util.concurrent.Future
 import kotlin.uuid.Uuid
 
-
 class DataSaveInstance(val uuid: Uuid) {
 
     private val openTasks = mutableListOf<Future<*>>()
     private var closing: Boolean = false
 
-    private val BLOCK_TICKS_CODEC: Codec<List<SavedTick<Block>>> = SavedTick.codec(BuiltInRegistries.BLOCK.byNameCodec()).listOf();
-    private val FLUID_TICKS_CODEC: Codec<List<SavedTick<Fluid>>> = SavedTick.codec(BuiltInRegistries.FLUID.byNameCodec()).listOf();
+    private val BLOCK_TICKS_CODEC: Codec<List<SavedTick<Block>>> = SavedTick.codec(BuiltInRegistries.BLOCK.byNameCodec()).listOf()
+    private val FLUID_TICKS_CODEC: Codec<List<SavedTick<Fluid>>> = SavedTick.codec(BuiltInRegistries.FLUID.byNameCodec()).listOf()
 
     var currentIsland: SkyblockIslandGroup? = null
         set(value) {
@@ -48,12 +47,12 @@ class DataSaveInstance(val uuid: Uuid) {
             }
             field = value
             storage = if (value != null) {
-                RegionFileStorage(RegionStorageInfo("boobs", Level.OVERWORLD, ""), path.resolve(value.name.lowercase()), true)
+                RegionFileStorage(RegionStorageInfo("save", Level.OVERWORLD, ""), path.resolve(value.name.lowercase()), true)
             } else {
                 null
             }
         }
-    val path: Path = SkyBlockWorldExporter.path.resolve(uuid.toHexString().take(2)).resolve(uuid.toHexString())
+    val path: Path = SkyBlockWorldExporter.path.resolve(uuid.toHexString())
     private var storage: RegionFileStorage? = null
         set(value) {
             field = value

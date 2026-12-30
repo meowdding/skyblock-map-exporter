@@ -7,7 +7,6 @@ import net.minecraft.util.ARGB
 import net.minecraft.util.Mth
 import net.minecraft.world.phys.AABB
 import org.apache.commons.lang3.mutable.MutableInt
-import tech.thatgravyboat.skyblockapi.api.events.render.RenderWorldEvent
 import tech.thatgravyboat.skyblockapi.helpers.McPlayer
 import kotlin.math.abs
 import kotlin.math.min

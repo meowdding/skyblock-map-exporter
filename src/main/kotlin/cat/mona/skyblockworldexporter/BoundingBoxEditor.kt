@@ -1,10 +1,7 @@
 package cat.mona.skyblockworldexporter
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
-import net.fabricmc.fabric.api.event.client.player.ClientPlayerBlockBreakEvents
-import net.fabricmc.fabric.api.event.player.AttackBlockCallback
 import net.fabricmc.fabric.api.event.player.BlockEvents
-import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents
 import net.minecraft.gizmos.GizmoStyle
 import net.minecraft.gizmos.Gizmos
 import net.minecraft.util.ARGB

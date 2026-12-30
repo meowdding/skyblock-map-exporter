@@ -1,7 +1,6 @@
 package cat.mona.skyblockworldexporter
 
 import net.minecraft.core.Vec3i
-import net.minecraft.gizmos.Gizmo
 import net.minecraft.gizmos.GizmoStyle
 import net.minecraft.gizmos.Gizmos
 import net.minecraft.world.phys.AABB
